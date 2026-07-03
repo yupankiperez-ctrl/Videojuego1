@@ -10,7 +10,7 @@ class Videojuego
         Console.WriteLine($"--- Estado Inicial ---");
         Console.WriteLine($"Salud: {saludPersonaje} | Pociones: {pocionesDisponibles}\n");
 
-        // 1. Paso por Valor
+        // 1. Paso por Valor.
         RecibirDano(saludPersonaje, 30);
         Console.WriteLine($"Después de RecibirDano (Por Valor): Salud = {saludPersonaje} (No cambió en Main)");
 
